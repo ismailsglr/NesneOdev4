@@ -1,0 +1,6 @@
+Bu ödevi hazırlarken önce beklentileri madde madde çıkardım, soyut sınıf, arayüz, kalıtım ve özel istisna şartlarını netleştirdim. Her dilde aynı şemayı (KuantumNesnesi temeli, IKritik arayüzü, VeriPaketi/KaranlikMadde/AntiMadde türevleri, KuantumCokusuException) tekrar kurarak davranışların birebir tutmasını sağladım.
+
+Stabilite kapsüllemesini setter içinde çözdüm, çöküşe sebep olan her adımda aynı özel hatayı fırlattım. Menü döngüsünde kullanıcı seçimlerine göre küçük yardımcı fonksiyonlar kullandım ve List tabanlı envanteri polimorfizmle dolaştım.
+
+Rastgele kimlik üretimi, ID aramalarında küçük-büyük harf duyarsızlığı ve kritik nesneler için tip kontrolü gibi detayları dört dilde de benzer mantıkla yürüttüm. Mesajları abartmadan sade tutup öğrenci diliyle anlattım ve son kontrolde senaryonun uçtan uca çalıştığından emin oldum.
+

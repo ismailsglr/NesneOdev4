@@ -1,0 +1,15 @@
+C:\Users\Windows 10\Desktop\nesneodev\C#\bin\Debug\net6.0\KuantumKaos.exe
+C:\Users\Windows 10\Desktop\nesneodev\C#\bin\Debug\net6.0\KuantumKaos.deps.json
+C:\Users\Windows 10\Desktop\nesneodev\C#\bin\Debug\net6.0\KuantumKaos.runtimeconfig.json
+C:\Users\Windows 10\Desktop\nesneodev\C#\bin\Debug\net6.0\KuantumKaos.dll
+C:\Users\Windows 10\Desktop\nesneodev\C#\bin\Debug\net6.0\KuantumKaos.pdb
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.csproj.AssemblyReference.cache
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.AssemblyInfoInputs.cache
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.AssemblyInfo.cs
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.csproj.CoreCompileInputs.cache
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.dll
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\refint\KuantumKaos.dll
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.pdb
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\KuantumKaos.genruntimeconfig.cache
+C:\Users\Windows 10\Desktop\nesneodev\C#\obj\Debug\net6.0\ref\KuantumKaos.dll
